@@ -1,1 +1,3 @@
-Welcome to the cloud-native-books wiki!
+# Contents
+
+- [Notes](https://github.com/weibeld/cloud-native-books/wiki/Notes)
